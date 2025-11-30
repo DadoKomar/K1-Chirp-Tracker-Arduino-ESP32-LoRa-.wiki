@@ -7,4 +7,4 @@ How to deploy Google Apps Script and gather LoRa data
 
 How to change parameter over LoRa - Console Send Message
 
-![alt](url)Pictures/IMG_20251130_022629.jpg
+Pictures/IMG_20251130_022629.jpg
